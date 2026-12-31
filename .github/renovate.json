@@ -9,7 +9,7 @@
     {
       "matchDatasources": ["docker"],
       "matchPackageNames": ["php"],
-      "allowedVersions": "<8.5"
+      "allowedVersions": "/^8\\.4\\./"
     },
     {
       "description": "Automerge patch level updates",
